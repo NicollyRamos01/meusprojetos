@@ -8,6 +8,10 @@
 body{
     font-family: "Roboto", sans-serif;
 }
+html{
+    scroll-behavior: smooth;
+}
+
 /* INICIO NAV */
 .nav{
     background-color: #000;
@@ -15,8 +19,12 @@ body{
     width: 100%;
     display: flex;
     justify-content: flex-end;
-
+    position: sticky;
+    top: 0;
+    z-index: 9;
 }
+
+
 .nav-list{
     display: flex;
     align-items: center;
@@ -146,3 +154,70 @@ body{
     margin-bottom: 40px;
     font-style: italic;
 }
+.action{
+    background-color: #1e1c1c;
+    border: 0;
+    padding: 14px 28px;
+    border-radius: 4px;
+    font-size: 18px;
+    color: #fff;
+    margin-top: 18px;
+    cursor: pointer;
+}
+/*FIM PROJETOS*/
+/*INICIO FOOTER*/
+
+
+footer{
+   width: 100%;
+   background-color: #000;
+   align-items: center;
+   justify-content: center;
+   padding: 18px 0;
+   color: #fff;
+   display: flex;
+}
+footer p{
+    font-size: 1rem;
+}
+/*FIM FOOTER*/
+/*RESPONSIVIDADE*/
+@media(max-width: 1050px){
+    /*INICIO MAIN*/
+
+    .main h1{
+        font-size: 45px;
+    }
+    .main p{
+        font-size:18px;
+    }
+    .main{
+        background-size: cover;
+    }
+    /*FIM MAIN*/
+     /*INICIO SOBRE*/
+
+    .sobre{
+        flex-direction: column;
+        padding-top: 80px;
+        padding-left: 0;
+        padding-right: 0;
+        padding-bottom: 0;
+    }
+    .sobre div{
+        max-width: 80%;
+    }
+    .sobre div h2{
+        font-size: 45px;
+    }
+    .sobre img{
+        width: 80%;
+        margin-top: 30px;
+    }
+    /*FIM SOBRE*/
+    /*INICIO PROJETOS*/
+    .projetos img{
+        width: 27.5%;
+    }
+}
+
